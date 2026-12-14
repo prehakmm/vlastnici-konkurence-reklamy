@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, nofollow, noarchive">
+  <meta name="googlebot" content="noindex, nofollow, noarchive">
+  <meta name="theme-color" content="#98491c">
+  <title>Konkurenční reklamy · Vlastníci</title>
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <a class="skip" href="#obsah">Přeskočit na obsah</a>
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="brand" href="./">
+        <span class="brand-mark" aria-hidden="true">V</span>
+        <span class="brand-text">
+          <span class="brand-name">Vlastníci</span>
+          <span class="brand-sub">monitoring reklam</span>
+        </span>
+      </a>
+      <label class="snapshot-label" for="snapshot">Snímek
+        <select id="snapshot"></select>
+      </label>
+    </div>
+  </header>
+  <main id="obsah" class="wrap">
+    <section class="intro">
+      <p class="kicker">Meta Ad Library · Česko</p>
+      <h1>Konkurenční reklamy</h1>
+      <p class="lede">Přehled aktivních reklam konkurence z veřejné Meta Ad Library pro Česko. Sledujeme, jak Bezrealitky a Bazoš mluví na majitele, kteří nemovitost prodávají nebo pronajímají sami.</p>
+      <p id="view-date" class="fine"></p>
+    </section>
+    <p id="status" class="status" role="status">Načítám snímky…</p>
+    <div id="app" hidden>
+      <section class="section" aria-labelledby="konkurenti-nadpis">
+        <h2 id="konkurenti-nadpis">Konkurenti</h2>
+        <p class="section-lead">Pět ukazatelů za každého inzerenta. Šipka je změna proti předchozímu snímku. Když starší snímek není, je u čísla první měření.</p>
+        <div id="kpi-root"></div>
+      </section>
+
+      <section class="section" aria-labelledby="temata-nadpis">
+        <div class="section-head">
+          <div>
+            <h2 id="temata-nadpis">Témata a claimy</h2>
+            <p class="section-lead">Téma určují klíčová slova z data/claims.json. První shoda podle priority vyhrává, zbytek spadne do Ostatní. Claim se počítá v textu, nadpisu i popisu a jedna reklama jich může mít víc.</p>
+          </div>
+          <label class="scope" for="advertiser">Rozsah grafů a tabulky
+            <select id="advertiser"></select>
+          </label>
+        </div>
+        <p id="chart-warning" class="warning" hidden>Grafy se nepodařilo načíst. Čísla, claimy a tabulka dál fungují.</p>
+        <div class="chart-grid">
+          <article class="panel">
+            <h3>Rozložení témat</h3>
+            <p id="themes-empty" class="fine" hidden></p>
+            <div class="chart-box dist"><canvas id="chart-themes"></canvas></div>
+          </article>
+          <article class="panel">
+            <h3>Trend témat</h3>
+            <p id="trend-empty" class="fine" hidden></p>
+            <div class="chart-box trend"><canvas id="chart-trend"></canvas></div>
+            <p id="trend-note" class="fine"></p>
+          </article>
+        </div>
+        <h3 class="subhead">Nejčastější sledované claimy</h3>
+        <div id="claims-root" class="claims"></div>
+      </section>
+
+      <section class="section" aria-labelledby="start-nadpis">
+        <h2 id="start-nadpis">Start reklam</h2>
+        <p class="section-lead">Kdy zachycené karty podle Ad Library začaly běžet.</p>
+        <article class="panel">
+          <p id="hist-empty" class="fine" hidden></p>
+          <div class="chart-box short"><canvas id="chart-hist"></canvas></div>
+          <p id="hist-note" class="fine"></p>
+        </article>
+      </section>
+
+      <section class="section" aria-labelledby="slova-nadpis">
+        <h2 id="slova-nadpis">Slova a spojení</h2>
+        <p class="section-lead">Četnost ve primárním textu, nadpisu a popisu. Krátká slovníková slova jsou vynechaná. Druhý blok dává stranou texty konkrétních inzerátů, aby bylo vidět jazyk značky.</p>
+        <div id="words-root"></div>
+      </section>
+
+      <section class="section" aria-labelledby="tabulka-nadpis">
+        <h2 id="tabulka-nadpis">Přehled reklam</h2>
+        <p class="section-lead">Plné znění textů. Odznak Nová se objeví u karet, které v předchozím snímku nebyly.</p>
+        <form id="filters" class="filters" action="#" role="search">
+          <label>Hledat
+            <input id="q" type="search" placeholder="Text, nadpis, popis, ID…" autocomplete="off">
+          </label>
+          <label>Téma
+            <select id="theme"></select>
+          </label>
+          <label>Formát
+            <select id="format"></select>
+          </label>
+          <label>Výzva k akci
+            <select id="cta"></select>
+          </label>
+          <label>Start od
+            <input id="from" type="date">
+          </label>
+          <label>Start do
+            <input id="to" type="date">
+          </label>
+          <button class="reset" id="reset" type="button">Zrušit filtry</button>
+        </form>
+        <p id="table-count" class="table-count" aria-live="polite"></p>
+        <p class="scroll-hint">Na úzké obrazovce tabulku posuňte do strany.</p>
+        <div class="table-wrap">
+          <table id="ads">
+            <thead id="ads-head"></thead>
+            <tbody id="ads-body"></tbody>
+          </table>
+        </div>
+      </section>
+    </div>
+  </main>
+  <footer class="site-footer">
+    <div class="wrap">
+      <p id="footer-dynamic"></p>
+      <p>Zdroj: veřejná <a href="https://www.facebook.com/ads/library/?active_status=active&amp;ad_type=all&amp;country=CZ">Meta Ad Library</a> (Facebook a Instagram), země Česko. Vlastníci.cz jsou portál, kde majitelé inzerují nemovitost sami, zdarma a bez provize. Nový snímek přibývá jako soubor do data/snapshots/ a datum do data/index.json.</p>
+    </div>
+  </footer>
+  <noscript><p class="status wrap">Pro zobrazení dashboardu zapněte JavaScript.</p></noscript>
+  <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.7/dist/chart.umd.min.js"></script>
+  <script src="js/logic.js"></script>
+  <script src="js/dashboard.js"></script>
+</body>
+</html>
