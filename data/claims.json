@@ -1,0 +1,100 @@
+{
+  "_poznamka": "Ručně upravitelná pravidla. Dashboard je načte v prohlížeči, kód se kvůli nim nemění. themes se zkouší podle priority (nižší číslo dřív) a první shoda vyhrává. fallback true je zbytkové téma Ostatní. order je pořadí v grafech. keywords a patterns se porovnávají bez diakritiky, bez ohledu na velikost písmen; mezery se sjednotí na jednu. match_property true zařadí reklamu s vyplněným objektem property (typ, cena nebo lokalita).",
+  "themes": [
+    {
+      "id": "konkretni",
+      "label": "Konkrétní inzeráty (prodej bytu/domu)",
+      "priority": 10,
+      "order": 30,
+      "color": "#263aa9",
+      "match_property": true,
+      "keywords": [
+        "nabízíme k prodeji",
+        "prodej bytu",
+        "prodej domu",
+        "prodej-bytu",
+        "prodej-domu",
+        "nabidka-prodej"
+      ]
+    },
+    {
+      "id": "premium",
+      "label": "Premium profil nájemníka",
+      "priority": 20,
+      "order": 40,
+      "color": "#4f5fbe",
+      "keywords": ["premium profil", "bezdlužnost"]
+    },
+    {
+      "id": "sprava",
+      "label": "Správa a garance nájmu",
+      "priority": 30,
+      "order": 50,
+      "color": "#c46a3a",
+      "keywords": [
+        "nájem na účtu",
+        "garantovaný nájem",
+        "správa vašich bytů",
+        "byt prázdný",
+        "garance nájmu"
+      ]
+    },
+    {
+      "id": "komfort",
+      "label": "Komfort / placený servis 1,5 %",
+      "priority": 40,
+      "order": 10,
+      "color": "#d66727",
+      "keywords": ["komfort", "1,5 %", "1,5%", "1.5 %", "1.5%"]
+    },
+    {
+      "id": "bezprovize",
+      "label": "Bez provize / bez realitky",
+      "priority": 50,
+      "order": 20,
+      "color": "#98491c",
+      "keywords": ["bez provize", "bez makléře", "obchodujete napřímo"]
+    },
+    {
+      "id": "ostatni",
+      "label": "Ostatní",
+      "priority": 999,
+      "order": 60,
+      "color": "#8d867f",
+      "fallback": true,
+      "keywords": []
+    }
+  ],
+  "claims": [
+    {
+      "id": "bez-5",
+      "label": "bez 5% provize",
+      "patterns": ["bez 5% provize", "bez 5 % provize", "bez 5%provize", "neplaťte 5 %", "neplaťte 5%"]
+    },
+    {
+      "id": "1-5-dph",
+      "label": "1,5 % + DPH",
+      "patterns": ["1,5 % + dph", "1,5% + dph", "1,5 %+dph", "1,5%+dph", "1.5 % + dph"]
+    },
+    {
+      "id": "statisice",
+      "label": "ušetřete statisíce",
+      "patterns": ["ušetřete statisíce"]
+    },
+    {
+      "id": "19-tisic",
+      "label": "19 000 Kč",
+      "patterns": ["19 000 Kč", "19 000Kč", "19.000 Kč", "19 000 kc"]
+    },
+    {
+      "id": "pravni-jistota",
+      "label": "právní jistota",
+      "patterns": ["právní jistota", "právní jistotu"]
+    },
+    {
+      "id": "najem-mesic",
+      "label": "nájem každý měsíc",
+      "patterns": ["nájem každý měsíc", "nájem na účtu každý měsíc"]
+    }
+  ]
+}

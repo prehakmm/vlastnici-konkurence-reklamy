@@ -1,0 +1,6 @@
+# Projektové GitHub Pages tento soubor pro indexaci neuplatní.
+# Crawleři čtou robots.txt jen z kořene uživatelského webu (účet.github.io/robots.txt),
+# ne z podsložky projektu. Zákaz indexace proto drží meta tagy v HTML.
+
+User-agent: *
+Disallow: /
