@@ -586,6 +586,86 @@
     return (snapshot && snapshot.collected_at) || date;
   }
 
+  const LONGEVITY_BUCKETS = [
+    { id: "d0", label: "0–7 dní", min: 0, max: 7 },
+    { id: "d8", label: "8–30 dní", min: 8, max: 30 },
+    { id: "d31", label: "31–90 dní", min: 31, max: 90 },
+    { id: "d90", label: "90+ dní", min: 91, max: Infinity }
+  ];
+
+  function longevityBucketId(days) {
+    if (typeof days !== "number" || !Number.isFinite(days) || days < 0) return null;
+    const bucket = LONGEVITY_BUCKETS.find((item) => days >= item.min && days <= item.max);
+    return bucket ? bucket.id : null;
+  }
+
+  function mean(values) {
+    const nums = (values || []).filter((value) => typeof value === "number" && Number.isFinite(value));
+    if (!nums.length) return null;
+    return nums.reduce((sum, value) => sum + value, 0) / nums.length;
+  }
+
+  function median(values) {
+    const nums = (values || []).filter((value) => typeof value === "number" && Number.isFinite(value)).sort((a, b) => a - b);
+    if (!nums.length) return null;
+    const mid = Math.floor(nums.length / 2);
+    if (nums.length % 2) return nums[mid];
+    return (nums[mid - 1] + nums[mid]) / 2;
+  }
+
+  function indexAnalyses(index) {
+    const list = (index && index.analyses) || [];
+    const dates = [];
+    const seen = new Set();
+    for (const item of list) {
+      const date = typeof item === "string" ? item : item && item.date;
+      if (!date || seen.has(date)) continue;
+      seen.add(date);
+      dates.push(String(date));
+    }
+    return dates.sort();
+  }
+
+  function longevityRecords(dates, snapshots, selectedDate, pageId) {
+    const index = (dates || []).indexOf(selectedDate);
+    if (index < 0) return [];
+    const lastById = new Map();
+    const anonymous = [];
+    for (let cursor = 0; cursor <= index; cursor += 1) {
+      const date = dates[cursor];
+      collectAds(snapshots[date], pageId).forEach((item) => {
+        const id = idOf(item.ad);
+        if (!id) {
+          if (date === selectedDate) anonymous.push({ item, date });
+          return;
+        }
+        lastById.set(id, { item, date });
+      });
+    }
+    const selectedEnd = collectedAt(snapshots[selectedDate], selectedDate);
+    const records = [];
+    const push = (entry) => {
+      const active = entry.date === selectedDate;
+      const end = active ? selectedEnd : collectedAt(snapshots[entry.date], entry.date);
+      records.push({
+        ad: entry.item.ad,
+        advertiser: entry.item.advertiser,
+        days: daysBetween(entry.item.ad && entry.item.ad.start_date, end),
+        active,
+        lastSeen: entry.date
+      });
+    };
+    for (const entry of lastById.values()) push(entry);
+    anonymous.forEach(push);
+    records.sort((a, b) => {
+      const left = a.days == null ? -1 : a.days;
+      const right = b.days == null ? -1 : b.days;
+      if (right !== left) return right - left;
+      return String((a.ad && a.ad.library_id) || "").localeCompare(String((b.ad && b.ad.library_id) || ""), "cs");
+    });
+    return records;
+  }
+
   return {
     normalize,
     escapeHtml,
@@ -626,6 +706,12 @@
     extractUrl,
     snippet,
     collectedAt,
-    adsOf
+    adsOf,
+    LONGEVITY_BUCKETS,
+    longevityBucketId,
+    mean,
+    median,
+    indexAnalyses,
+    longevityRecords
   };
 });

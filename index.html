@@ -41,6 +41,38 @@
         <div id="kpi-root"></div>
       </section>
 
+      <section class="section" aria-labelledby="beh-nadpis">
+        <h2 id="beh-nadpis">Nejdéle běžící reklamy</h2>
+        <p class="section-lead">Delší běh bereme jako náhradní signál výkonu: inzerent obvykle nechává zapnuté to, co se mu vyplácí. Není to měření prokliků ani prodejů, jen proxy z toho, co ve snímku pořád běží. Dny se počítají jako datum snímku minus datum startu.</p>
+        <p id="longevity-status" class="fine"></p>
+        <div id="long-cards" class="long-grid"></div>
+        <article class="panel">
+          <h3>Dny běhu u nejdéle zapnutých</h3>
+          <p id="long-chart-empty" class="fine" hidden></p>
+          <div class="chart-box longevity"><canvas id="chart-long"></canvas></div>
+        </article>
+        <div class="chart-grid longevity-split">
+          <article class="panel">
+            <h3>Koše délky běhu</h3>
+            <p class="fine">Koše a průměry jsou jen z karet, které v tomto snímku ještě běží. 90+ znamená 91 dní a víc.</p>
+            <p id="bucket-empty" class="fine" hidden></p>
+            <div class="chart-box dist"><canvas id="chart-buckets"></canvas></div>
+            <div id="bucket-root"></div>
+          </article>
+          <article class="panel">
+            <h3>Průměr a medián podle tématu</h3>
+            <p class="fine">Vyšší medián znamená, že téma nechávají žít déle.</p>
+            <div id="theme-longevity"></div>
+          </article>
+        </div>
+      </section>
+
+      <section class="section" aria-labelledby="analyza-nadpis">
+        <h2 id="analyza-nadpis">AI analýza textů</h2>
+        <p class="section-lead">Rozbor k vybranému snímku je uložený v datech a prohlížeč ho jen zobrazí. Nevymýšlí si čísla za běhu.</p>
+        <div id="analysis-root"></div>
+      </section>
+
       <section class="section" aria-labelledby="temata-nadpis">
         <div class="section-head">
           <div>
@@ -87,7 +119,7 @@
 
       <section class="section" aria-labelledby="tabulka-nadpis">
         <h2 id="tabulka-nadpis">Přehled reklam</h2>
-        <p class="section-lead">Plné znění textů. Odznak Nová se objeví u karet, které v předchozím snímku nebyly.</p>
+        <p class="section-lead">Plné znění textů. Výchozí řazení je podle dní běhu, od nejdelšího. Odznak Nová se objeví u karet, které v předchozím snímku nebyly.</p>
         <form id="filters" class="filters" action="#" role="search">
           <label>Hledat
             <input id="q" type="search" placeholder="Text, nadpis, popis, ID…" autocomplete="off">

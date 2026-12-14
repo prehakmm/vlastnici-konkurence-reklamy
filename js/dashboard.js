@@ -10,7 +10,9 @@
     date: null,
     advertiser: "",
     filters: { q: "", theme: "", format: "", cta: "", from: "", to: "" },
-    sort: { key: "start", dir: "desc" }
+    sort: { key: "days", dir: "desc" },
+    analysisDates: [],
+    analyses: {}
   };
   const charts = {};
 
@@ -647,11 +649,15 @@
     const dir = state.sort.dir === "asc" ? 1 : -1;
     const av = sortValue(a, state.sort.key);
     const bv = sortValue(b, state.sort.key);
-    if (av == null && bv == null) return 0;
+    const byId = String((a.ad && a.ad.library_id) || "").localeCompare(String((b.ad && b.ad.library_id) || ""), "cs");
+    if (av == null && bv == null) return byId;
     if (av == null) return 1;
     if (bv == null) return -1;
-    if (typeof av === "number" && typeof bv === "number") return (av - bv) * dir;
-    return String(av).localeCompare(String(bv), "cs", { numeric: true }) * dir;
+    const primary =
+      typeof av === "number" && typeof bv === "number"
+        ? (av - bv) * dir
+        : String(av).localeCompare(String(bv), "cs", { numeric: true }) * dir;
+    return primary || byId;
   }
 
   function textBlock(label, value, query) {
@@ -800,6 +806,361 @@
       .join("");
   }
 
+  function formatStatDays(value) {
+    if (typeof value !== "number" || !Number.isFinite(value)) return "—";
+    const rounded = Math.round(value * 10) / 10;
+    return K.formatNumber(rounded, {
+      maximumFractionDigits: 1,
+      minimumFractionDigits: Number.isInteger(rounded) ? 0 : 1
+    });
+  }
+
+  function longevityNow() {
+    return K.longevityRecords(state.dates, state.snapshots, state.date, state.advertiser);
+  }
+
+  function renderLongevity() {
+    const records = longevityNow().filter((record) => record.days != null);
+    const active = records.filter((record) => record.active);
+    const stopped = records.filter((record) => !record.active);
+    const status = $("longevity-status");
+    const cards = $("long-cards");
+    if (!records.length) {
+      status.textContent = "V tomto výběru není žádná karta s datem startu.";
+      cards.innerHTML = "";
+      hideChart("chart-long");
+      hideChart("chart-buckets");
+      $("long-chart-empty").hidden = false;
+      $("long-chart-empty").textContent = "Není co vykreslit.";
+      $("bucket-empty").hidden = false;
+      $("bucket-empty").textContent = "Není co zařadit do košů.";
+      $("bucket-root").innerHTML = "";
+      $("theme-longevity").innerHTML = '<p class="fine">Žádné téma.</p>';
+      return;
+    }
+    const stoppedNote = stopped.length
+      ? " Ukončené (" + K.formatNumber(stopped.length) + ") jsou v žebříčku označené a do košů ani průměrů se nepočítají."
+      : " Ukončená karta se tu objeví, až v dalším snímku chybí.";
+    status.textContent =
+      "V žebříčku je " +
+      K.formatNumber(active.length) +
+      " " +
+      K.plural(active.length, "běžící karta", "běžící karty", "běžících karet") +
+      "." +
+      stoppedNote;
+    const names = new Set(records.map((record) => record.advertiser && record.advertiser.name).filter(Boolean));
+    cards.innerHTML = records
+      .slice(0, 10)
+      .map((record, index) => {
+        const ad = record.ad;
+        const theme = K.themeById(state.rules.themes, K.classifyTheme(ad, state.rules.themes));
+        const color = K.safeColor(theme.color, "#8d867f");
+        const headlines = K.headlinesOf(ad);
+        const headline = headlines.length ? headlines.join("\n") : "";
+        const primary = ad.primary_text == null || String(ad.primary_text).trim() === "" ? "" : String(ad.primary_text);
+        const href = ad.library_id != null ? K.adLibraryUrl(ad.library_id) : "";
+        const variantCount = typeof ad.variants_count === "number" ? ad.variants_count : null;
+        const variants =
+          variantCount == null
+            ? "počet variant neuveden"
+            : K.formatNumber(variantCount) + " " + K.plural(variantCount, "varianta", "varianty", "variant");
+        const who = names.size > 1 ? K.escapeHtml(record.advertiser.name || "") + " · " : "";
+        return (
+          '<article class="long-card' +
+          (record.active ? "" : " is-stopped") +
+          '"><div class="long-top"><div><p class="long-rank">' +
+          K.formatNumber(index + 1) +
+          '. místo</p><p class="long-days">' +
+          K.escapeHtml(K.daysLabel(record.days)) +
+          '</p></div><span class="' +
+          (record.active ? "badge-live" : "badge-stopped") +
+          '">' +
+          (record.active ? "Běží" : "Ukončená") +
+          "</span></div><p class=\"long-meta\">" +
+          who +
+          "Start " +
+          (ad.start_date ? K.escapeHtml(K.formatDate(ad.start_date)) : "—") +
+          " · " +
+          K.escapeHtml(formatLabel(ad.format)) +
+          " · " +
+          variants +
+          (record.active ? "" : " · naposledy " + K.escapeHtml(K.formatDate(record.lastSeen))) +
+          '</p><p class="long-meta"><span class="theme-pill"><span class="dot" style="background:' +
+          color +
+          '"></span>' +
+          K.escapeHtml(theme.label) +
+          "</span></p>" +
+          '<p class="long-headline">' +
+          (headline ? '<span class="copy-body">' + K.escapeHtml(headline) + "</span>" : '<span class="muted">Bez nadpisu</span>') +
+          "</p>" +
+          (primary
+            ? '<p class="copy-body">' + K.escapeHtml(primary) + "</p>"
+            : '<p class="muted">Primární text ve snímku chybí.</p>') +
+          (href
+            ? '<p class="long-meta"><a href="' +
+              K.escapeHtml(href) +
+              '" target="_blank" rel="noopener noreferrer">Otevřít v Ad Library</a></p>'
+            : "") +
+          "</article>"
+        );
+      })
+      .join("");
+
+    const top = records.slice(0, 18);
+    const longEmpty = $("long-chart-empty");
+    if (!chartReady()) {
+      hideChart("chart-long");
+      hideChart("chart-buckets");
+      longEmpty.hidden = false;
+      longEmpty.textContent = "Graf se nepodařilo načíst. Žebříček nad ním zůstává.";
+    } else {
+      longEmpty.hidden = true;
+      mountChart("chart-long", {
+        type: "bar",
+        data: {
+          labels: top.map((record) => {
+            const headline = K.headlinesOf(record.ad)[0] || String(record.ad.primary_text || "").split("\n")[0] || "Bez textu";
+            const cut = headline.length > 34 ? headline.slice(0, 33) + "…" : headline;
+            return (record.active ? "" : "Ukončená · ") + record.days + " · " + cut;
+          }),
+          datasets: [
+            {
+              data: top.map((record) => record.days),
+              backgroundColor: top.map((record, index) => {
+                const theme = K.themeById(state.rules.themes, K.classifyTheme(record.ad, state.rules.themes));
+                return K.safeColor(theme.color, PALETTE[index % PALETTE.length]);
+              }),
+              borderRadius: 6,
+              maxBarThickness: 18
+            }
+          ]
+        },
+        options: {
+          indexAxis: "y",
+          responsive: true,
+          maintainAspectRatio: false,
+          plugins: {
+            legend: { display: false },
+            tooltip: {
+              callbacks: {
+                title(items) {
+                  const record = top[items[0].dataIndex];
+                  return K.headlinesOf(record.ad)[0] || "Bez nadpisu";
+                },
+                label(context) {
+                  const record = top[context.dataIndex];
+                  const theme = K.themeById(state.rules.themes, K.classifyTheme(record.ad, state.rules.themes));
+                  return (
+                    K.daysLabel(record.days) +
+                    " · " +
+                    theme.label +
+                    " · " +
+                    (record.active ? "běží" : "ukončená")
+                  );
+                }
+              }
+            }
+          },
+          scales: {
+            x: { beginAtZero: true, title: { display: true, text: "Dny běhu" }, ticks: { precision: 0 } },
+            y: { ticks: { autoSkip: false, font: { size: 11 } } }
+          }
+        }
+      });
+    }
+
+    const themes = K.themesForDisplay(state.rules.themes).filter((theme) =>
+      active.some((record) => K.classifyTheme(record.ad, state.rules.themes) === theme.id)
+    );
+    const bucketEmpty = $("bucket-empty");
+    if (!active.length) {
+      hideChart("chart-buckets");
+      bucketEmpty.hidden = false;
+      bucketEmpty.textContent = "V tomto snímku neběží žádná karta. Koše jsou prázdné.";
+      $("bucket-root").innerHTML = "";
+    } else if (chartReady()) {
+      bucketEmpty.hidden = true;
+      mountChart("chart-buckets", {
+        type: "bar",
+        data: {
+          labels: K.LONGEVITY_BUCKETS.map((bucket) => bucket.label),
+          datasets: themes.map((theme, index) => ({
+            label: theme.label,
+            data: K.LONGEVITY_BUCKETS.map(
+              (bucket) =>
+                active.filter(
+                  (record) =>
+                    K.longevityBucketId(record.days) === bucket.id &&
+                    K.classifyTheme(record.ad, state.rules.themes) === theme.id
+                ).length
+            ),
+            backgroundColor: K.safeColor(theme.color, PALETTE[index % PALETTE.length]),
+            borderRadius: 4,
+            maxBarThickness: 22
+          }))
+        },
+        options: {
+          indexAxis: "y",
+          responsive: true,
+          maintainAspectRatio: false,
+          plugins: {
+            legend: { position: "bottom", labels: { boxWidth: 12, font: { size: 11 } } }
+          },
+          scales: {
+            x: { stacked: true, beginAtZero: true, ticks: { precision: 0 } },
+            y: { stacked: true, ticks: { autoSkip: false } }
+          }
+        }
+      });
+    }
+    $("bucket-root").innerHTML =
+      '<ul class="bucket-list">' +
+      K.LONGEVITY_BUCKETS.map((bucket) => {
+        const rows = active.filter((record) => K.longevityBucketId(record.days) === bucket.id);
+        const parts = themes
+          .map((theme) => {
+            const count = rows.filter((record) => K.classifyTheme(record.ad, state.rules.themes) === theme.id).length;
+            return count ? theme.label + " " + K.formatNumber(count) : "";
+          })
+          .filter(Boolean)
+          .join(", ");
+        return (
+          "<li><strong>" +
+          K.escapeHtml(bucket.label) +
+          "</strong>: " +
+          K.formatNumber(rows.length) +
+          (parts ? " (" + K.escapeHtml(parts) + ")" : "") +
+          "</li>"
+        );
+      }).join("") +
+      "</ul>";
+
+    const themeRows = themes
+      .map((theme) => {
+        const values = active
+          .filter((record) => K.classifyTheme(record.ad, state.rules.themes) === theme.id)
+          .map((record) => record.days);
+        return { theme, values, median: K.median(values), mean: K.mean(values), max: values.length ? Math.max(...values) : null };
+      })
+      .sort((a, b) => (b.median || 0) - (a.median || 0));
+    $("theme-longevity").innerHTML = themeRows.length
+      ? '<table class="mini-table"><thead><tr><th scope="col">Téma</th><th scope="col">Karet</th><th scope="col">Průměr</th><th scope="col">Medián</th><th scope="col">Nejdéle</th></tr></thead><tbody>' +
+        themeRows
+          .map((row) => {
+            const color = K.safeColor(row.theme.color, "#8d867f");
+            return (
+              "<tr><td><span class=\"theme-pill\"><span class=\"dot\" style=\"background:" +
+              color +
+              '"></span>' +
+              K.escapeHtml(row.theme.label) +
+              "</span></td><td>" +
+              K.formatNumber(row.values.length) +
+              "</td><td>" +
+              formatStatDays(row.mean) +
+              "</td><td>" +
+              formatStatDays(row.median) +
+              "</td><td>" +
+              formatStatDays(row.max) +
+              "</td></tr>"
+            );
+          })
+          .join("") +
+        "</tbody></table>"
+      : '<p class="fine">Žádné běžící karty.</p>';
+  }
+
+  function renderAnalysis() {
+    const root = $("analysis-root");
+    const analysis = state.analyses[state.date];
+    if (!analysis) {
+      root.innerHTML =
+        '<p class="fine">K snímku z ' +
+        K.escapeHtml(K.formatDate(state.date)) +
+        " analýza zatím není. Přidá se jako data/analysis/" +
+        K.escapeHtml(state.date) +
+        ".json a datum do pole analyses v data/index.json.</p>";
+      return;
+    }
+    const cards = (analysis.cards || [])
+      .map(
+        (card) =>
+          '<article class="analysis-card"><p class="analysis-kicker">' +
+          K.escapeHtml(card.label || "") +
+          '</p><p class="analysis-value">' +
+          K.escapeHtml(card.value || "") +
+          "</p><p>" +
+          K.escapeHtml(card.note || "") +
+          "</p></article>"
+      )
+      .join("");
+    const sections = (analysis.sections || [])
+      .map((section, index) => {
+        const cites = (section.citations || [])
+          .map((cite) => {
+            const href = cite.library_id != null ? K.adLibraryUrl(cite.library_id) : "";
+            const link = href
+              ? '<a href="' + K.escapeHtml(href) + '" target="_blank" rel="noopener noreferrer">Otevřít v Ad Library</a>'
+              : "";
+            return (
+              '<blockquote class="cite"><p>' +
+              K.escapeHtml(cite.quote || "") +
+              "</p><footer>" +
+              K.escapeHtml(cite.meta || "") +
+              (cite.meta && link ? " · " : "") +
+              link +
+              (cite.library_id != null ? '<span class="id">' + K.escapeHtml(String(cite.library_id)) + "</span>" : "") +
+              "</footer></blockquote>"
+            );
+          })
+          .join("");
+        const body = (section.paragraphs || []).map((text) => "<p>" + K.escapeHtml(text) + "</p>").join("");
+        return (
+          '<details class="fold"' +
+          (index === 0 ? " open" : "") +
+          "><summary><span class=\"fold-title\">" +
+          K.escapeHtml(section.title || "") +
+          '</span><span class="fold-sum">' +
+          K.escapeHtml(section.summary || "") +
+          '</span></summary><div class="fold-body">' +
+          body +
+          cites +
+          "</div></details>"
+        );
+      })
+      .join("");
+    const ideas = (analysis.ideas || [])
+      .map((idea) => "<li>" + K.escapeHtml(idea) + "</li>")
+      .join("");
+    const ideasBlock = ideas
+      ? '<details class="fold" open><summary><span class="fold-title">Návrhy nadpisů pro Vlastníky</span><span class="fold-sum">Jen zdarma, bez provize a napřímo. Žádné další sliby.</span></summary><div class="fold-body"><ol class="idea-list">' +
+        ideas +
+        "</ol></div></details>"
+      : "";
+    const changes = analysis.changes;
+    let changesBlock = "";
+    const previous = state.analysisDates.filter((date) => date < state.date && state.analyses[date]).pop();
+    if (changes && (typeof changes === "string" || changes.summary || (changes.points && changes.points.length))) {
+      const summary = typeof changes === "string" ? changes : changes.summary || "";
+      const points = typeof changes === "string" ? [] : changes.points || [];
+      changesBlock =
+        '<details class="fold" open><summary><span class="fold-title">Co se změnilo</span></summary><div class="fold-body">' +
+        (summary ? "<p>" + K.escapeHtml(summary) + "</p>" : "") +
+        (points.length ? "<ul class=\"idea-list\">" + points.map((point) => "<li>" + K.escapeHtml(point) + "</li>").join("") + "</ul>" : "") +
+        "</div></details>";
+    } else if (previous) {
+      changesBlock =
+        '<p class="fine">Předchozí analýza je z ' +
+        K.escapeHtml(K.formatDate(previous)) +
+        ". Tento soubor neuvádí, co se proti ní změnilo.</p>";
+    }
+    root.innerHTML =
+      (analysis.lead ? '<p class="analysis-lead">' + K.escapeHtml(analysis.lead) + "</p>" : "") +
+      (cards ? '<div class="analysis-cards">' + cards + "</div>" : "") +
+      changesBlock +
+      sections +
+      ideasBlock;
+  }
+
   function renderMeta() {
     const current = snapshot();
     const when = K.formatDate(K.collectedAt(current, state.date));
@@ -813,6 +1174,8 @@
   function render() {
     renderMeta();
     renderKpis();
+    renderLongevity();
+    renderAnalysis();
     renderFilterOptions();
     renderAnalytics();
     renderTable();
@@ -821,13 +1184,14 @@
   function bind() {
     $("snapshot").addEventListener("change", (event) => {
       state.date = event.target.value;
-      state.sort = { key: "start", dir: "desc" };
+      state.sort = { key: "days", dir: "desc" };
       render();
     });
     $("filters").addEventListener("submit", (event) => event.preventDefault());
     $("advertiser").addEventListener("change", () => {
       state.advertiser = $("advertiser").value;
       renderFilterOptions();
+      renderLongevity();
       renderAnalytics();
       renderTable();
     });
@@ -897,6 +1261,18 @@
       await Promise.all(
         state.dates.map(async (date) => {
           state.snapshots[date] = await loadJson("data/snapshots/" + date + ".json");
+        })
+      );
+      state.analysisDates = K.indexAnalyses(index).filter((date) => /^\d{4}-\d{2}-\d{2}$/.test(date));
+      state.analyses = {};
+      await Promise.all(
+        state.analysisDates.map(async (date) => {
+          try {
+            const response = await fetch("data/analysis/" + date + ".json", { cache: "no-cache" });
+            state.analyses[date] = response.ok ? await response.json() : null;
+          } catch (error) {
+            state.analyses[date] = null;
+          }
         })
       );
       state.date = state.dates[state.dates.length - 1];

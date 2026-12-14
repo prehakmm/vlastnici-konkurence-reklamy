@@ -11,20 +11,39 @@ Rozhraní je celé česky. Grafy kreslí Chart.js z CDN, jinak stránka nic nest
 
 ## Týdenní aktualizace
 
-Nový snímek přidává bot **každý čtvrtek**. Nemění HTML, CSS ani JS. Udělá jen dvě věci:
+Nový snímek přidává bot **každý čtvrtek**. Nemění HTML, CSS ani JS. Udělá tohle:
 
 1. Uloží soubor `data/snapshots/YYYY-MM-DD.json`.
 2. Přidá totéž datum na konec pole `snapshots` v `data/index.json`.
+3. Uloží rozbor `data/analysis/YYYY-MM-DD.json` a totéž datum přidá na konec pole `analyses`.
 
-Datum v názvu souboru je den sběru a má odpovídat poli `collected_at` uvnitř JSON. Dashboard data seřadí sám, na pořadí v `index.json` nezáleží. Stejné datum tam nechte jen jednou.
+Datum v názvu souboru je den sběru a má odpovídat poli `collected_at` uvnitř snímku. Dashboard data seřadí sám, na pořadí v `index.json` nezáleží. Stejné datum tam nechte jen jednou. Když analýza k datu chybí, zbytek dashboardu se načte a sekce analýzy řekne, že soubor není.
 
 `data/index.json`:
 
 ```json
 {
-  "snapshots": ["2026-12-14", "2026-12-18"]
+  "snapshots": ["2026-12-14", "2026-12-18"],
+  "analyses": ["2026-12-14", "2026-12-18"]
 }
 ```
+
+Tvar snímku se nemění. Délku běhu dashboard počítá sám (datum snímku minus `start_date`). Do dat se neukládá.
+
+### Analýza textů
+
+Soubor `data/analysis/YYYY-MM-DD.json` je hotový český rozbor k danému snímku. Prohlížeč ho jen zobrazí. Píše se z textů karet a z délky běhu, bez vymyšlených čísel.
+
+Pole:
+
+- `date` je datum snímku.
+- `lead` je úvodní odstavec.
+- `cards` jsou krátké karty (`label`, `value`, `note`).
+- `sections` jsou rozbalovací bloky. Každý má `title`, `summary`, `paragraphs` a `citations`. Citace má `library_id`, doslovný `quote` z karty a `meta`.
+- `ideas` jsou návrhy nadpisů. U Vlastníků zůstávají u toho, že inzerce je zdarma, bez provize a napřímo. Žádné další sliby o servisu, úschově nebo cenách.
+- `changes` je `null`, když jde o první analýzu. Když už starší soubor existuje, bot sem napíše `{ "summary": "...", "points": ["..."] }` a dashboard ukáže blok „Co se změnilo“.
+
+Každá citace musí být doslovný úryvek z karty s daným `library_id` v tom snímku.
 
 ### Tvar snímku
 
@@ -60,6 +79,8 @@ Sledované claimy: „bez 5% provize“, „1,5 % + DPH“, „ušetřete statis
 - **Ukončené od minula** jsou karty z předchozího snímku, které v aktuálním chybí.
 - Procenta porovnávají stejný ukazatel s předchozím snímkem. U novinek a úbytků se procento objeví až ve třetím snímku (porovnává se tok s tokem). Když není s čím srovnávat, dashboard píše **první měření**.
 - Odznak **Nová** v tabulce má stejný význam jako „nové od minula“. V prvním snímku se neobjeví.
+- **Dny běhu** jsou datum snímku minus `start_date`. Tabulka je seřazená od nejdelšího běhu. Koše jsou 0–7, 8–30, 31–90 a 90+ (91 dní a víc). Průměr a medián se počítají jen z karet, které v daném snímku ještě běží.
+- Karta, která byla v některém starším snímku a v tom vybraném už není, je v žebříčku **ukončená**. Délka se jí počítá k datu snímku, ve kterém byla naposledy. Do košů a průměrů se nebere.
 
 Počty kreativ, variant, témat a slov vycházejí ze zachycených karet. Když je karet méně, než Ad Library uvádí aktivních reklam, je to u inzerenta napsané.
 
