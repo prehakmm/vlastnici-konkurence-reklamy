@@ -1,0 +1,771 @@
+{
+  "collected_at": "2026-12-24",
+  "advertisers": [
+    {
+      "name": "Bezrealitky",
+      "page_id": "93585393577",
+      "active_ads_cz": 56,
+      "active_ads_all": 90,
+      "cards_captured": 43,
+      "sum_variants": 72,
+      "ads": [
+        {
+          "library_id": "4562023080741794",
+          "start_date": "2026-07-29",
+          "platforms": null,
+          "variants_count": 1,
+          "format": "image",
+          "primary_text": "",
+          "headlines": [
+            "Kompletní servis bez makléře"
+          ],
+          "link_description": "Ušetřete statisíce na Bezrealitky.cz",
+          "cta": "Learn More",
+          "destination": null,
+          "image_url": null,
+          "multiple_versions": true
+        },
+        {
+          "library_id": "1408231274494230",
+          "start_date": "2026-08-04",
+          "platforms": null,
+          "variants_count": 2,
+          "format": "image",
+          "primary_text": "Prodávejte s profíky, ale bez 5% provize. Kompletní servis a právní jistota za férových 1,5 % + DPH.",
+          "headlines": [
+            "Odměna jen 1,5 % + DPH. Neplaťte 5 % jinde."
+          ],
+          "link_description": "Bezpečně a bez starostí",
+          "cta": "Learn More",
+          "destination": null,
+          "image_url": null,
+          "multiple_versions": true
+        },
+        {
+          "library_id": "1059267889794073",
+          "start_date": "2026-08-04",
+          "platforms": null,
+          "variants_count": 1,
+          "format": "image",
+          "primary_text": "Prodávejte s profíky, ale bez 5% provize. Kompletní servis a právní jistota za férových 1,5 % + DPH.",
+          "headlines": [
+            "Odměna jen 1,5 % + DPH. Neplaťte 5 % jinde."
+          ],
+          "link_description": "Bezpečně a bez starostí",
+          "cta": "Learn More",
+          "destination": null,
+          "image_url": null,
+          "multiple_versions": true
+        },
+        {
+          "library_id": "2103291923923992",
+          "start_date": "2026-08-04",
+          "platforms": null,
+          "variants_count": 3,
+          "format": "image",
+          "primary_text": "Prodáváte nemovitost? Nenechte se oškubat. Komfort nabízí kompletní servis a právní ochranu za férovou odměnu.",
+          "headlines": [
+            "Komfort od Bezrealitky"
+          ],
+          "link_description": "Bezpečně a bez starostí",
+          "cta": "Learn More",
+          "destination": null,
+          "image_url": null,
+          "multiple_versions": true
+        },
+        {
+          "library_id": "27842894508655544",
+          "start_date": "2026-07-29",
+          "platforms": null,
+          "variants_count": 2,
+          "format": "video",
+          "primary_text": "Inzerát je jen začátek. Smlouvy od advokátů, bezpečná úschova peněz i správa pronájmu stojí za vámi.",
+          "headlines": [
+            "Vaše nemovitost, vaše pravidla"
+          ],
+          "link_description": "Ušetřete statisíce",
+          "cta": "See Details",
+          "destination": null,
+          "image_url": null,
+          "multiple_versions": true
+        },
+        {
+          "library_id": "2295042431250659",
+          "start_date": "2026-08-23",
+          "platforms": null,
+          "variants_count": 5,
+          "format": "video",
+          "primary_text": "Prodáváte nemovitost? Nenechte se oškubat. Komfort nabízí kompletní servis a právní ochranu za férovou odměnu.",
+          "headlines": [
+            "Komfort od Bezrealitky"
+          ],
+          "link_description": "Bezpečně a bez starostí",
+          "cta": "See Details",
+          "destination": null,
+          "image_url": null,
+          "multiple_versions": true
+        },
+        {
+          "library_id": "1063221776680768",
+          "start_date": "2026-08-04",
+          "platforms": null,
+          "variants_count": 2,
+          "format": "image",
+          "primary_text": "Neprodávejte pod cenou. Díky našim datům nastavíme strategii tak, abyste získali maximum. Full servis, právní ochrana a provize jen 1,5 % + DPH.",
+          "headlines": [
+            "Prodáme váš dům za nejvyšší cenu."
+          ],
+          "link_description": "Kompletní právní servis v ceně.",
+          "cta": "Learn More",
+          "destination": null,
+          "image_url": null,
+          "multiple_versions": true
+        },
+        {
+          "library_id": "2161481921111808",
+          "start_date": "2026-09-23",
+          "platforms": null,
+          "variants_count": 1,
+          "format": "video",
+          "primary_text": "Hledání pronájmu nemusí být výslech. 🤷‍♂️\n\nVyplňte Premium profil na Bezrealitky a ušetřete si čas i nervy na prohlídkách:\n⚡ Předběhněte ostatní – vidíte inzeráty dřív než ostatní\n🔒 Získejte důvěru – potvrzení o bezdlužnosti přímo v profilu\n💰 Ušetřete – v průměru 19 000 Kč na provizi realitce\n\nAktivujte Premium profil a najděte nový domov dřív než ostatní! 🔑👇",
+          "headlines": [
+            "Najděte pronájem bez stresu"
+          ],
+          "link_description": "Zvyšte své šance na pronájem až 5x. Bezrealitky.cz",
+          "cta": "See details",
+          "destination": "WWW.BEZREALITKY.CZ",
+          "image_url": null,
+          "multiple_versions": false
+        },
+        {
+          "library_id": "1047335154374162",
+          "start_date": "2026-08-04",
+          "platforms": null,
+          "variants_count": 2,
+          "format": "image",
+          "primary_text": "My vás neoškubeme. Za 1,5 % + DPH dostanete kompletní servis, právníka i bezpečnou úschovu peněz. To je Komfort.",
+          "headlines": [
+            "Prodej s klidem."
+          ],
+          "link_description": "Kompletní právní servis v ceně.",
+          "cta": "Learn More",
+          "destination": null,
+          "image_url": null,
+          "multiple_versions": true
+        },
+        {
+          "library_id": "1047308054702527",
+          "start_date": "2026-08-23",
+          "platforms": null,
+          "variants_count": 1,
+          "format": "video",
+          "primary_text": "My vás neoškubeme. Za 1,5 % + DPH dostanete kompletní servis, právníka i bezpečnou úschovu peněz. To je Komfort.",
+          "headlines": [
+            "Platíte až po úspěšném prodeji."
+          ],
+          "link_description": "Kompletní právní servis v ceně.",
+          "cta": "See Details",
+          "destination": null,
+          "image_url": null,
+          "multiple_versions": true
+        },
+        {
+          "library_id": "4704478389829778",
+          "start_date": "2026-09-23",
+          "platforms": null,
+          "variants_count": 1,
+          "format": "image",
+          "primary_text": "Nájem na účtu každý měsíc — i když je byt prázdný. Nájemníky, opravy i vyúčtování řešíme my. Kalkulace nezávazně.",
+          "headlines": [
+            "Garantovaný nájem každý měsíc"
+          ],
+          "link_description": "Kompletní správa vašich bytů",
+          "cta": "See Details",
+          "destination": null,
+          "image_url": null,
+          "multiple_versions": true
+        },
+        {
+          "library_id": "1031610653058162",
+          "start_date": "2026-07-29",
+          "platforms": null,
+          "variants_count": 1,
+          "format": "image",
+          "primary_text": "Provize realitce ukrojí z prodeje statisíce. Na bezrealitky obchodujete napřímo, bez provize a vaše peníze zůstanou vám.",
+          "headlines": [
+            "Nemovitost bez provize pro realitku"
+          ],
+          "link_description": "Ušetřete statisíce",
+          "cta": "Learn More",
+          "destination": null,
+          "image_url": null,
+          "multiple_versions": true
+        },
+        {
+          "library_id": "1582929816866876",
+          "start_date": "2026-08-23",
+          "platforms": null,
+          "variants_count": 1,
+          "format": "video",
+          "primary_text": "Prodáváte nemovitost? Nenechte se oškubat. Komfort nabízí kompletní servis a právní ochranu za férovou odměnu.",
+          "headlines": [
+            "Komfort od Bezrealitky"
+          ],
+          "link_description": "Bezpečně a bez starostí",
+          "cta": "See details",
+          "destination": "WWW.BEZREALITKY.CZ",
+          "image_url": null,
+          "multiple_versions": false
+        },
+        {
+          "library_id": "1463238491898643",
+          "start_date": "2026-11-25",
+          "platforms": null,
+          "variants_count": 1,
+          "format": "carousel",
+          "primary_text": "Nabízíme k prodeji soubor dvou samostatných nemovitostí v obci Tuchořice, okres Louny, který tvoří rodinný dům o dispozici 5+1 a obytné ploše přibližně 171 m² a rekreační objekt o dispozici 2+1 a ploše přibližně 92 m². Obě stavby prošly rozsáhlou rekonstrukcí a nacházejí se na souboru pozemků o celkové výměře 1 595 m². Nemovitost nabízí zajímavou možnost vícegeneračního bydlení, kdy mohou jednotliví členové rodiny využívat samostatné objekty a zároveň zůstat v bezprostřední blízkosti.🏠\n📍Tuchořice, Ústecký kraj\n🔑 9 850 000 Kč\n\n👀 Více informací exkluzivně na: https://www.bezrealitky.cz/nemovitosti-byty-domy/1080772-nabidka-prodej-domu-tuchorice",
+          "headlines": [
+            "Prodej domu"
+          ],
+          "link_description": "Tuchořice, Ústecký kraj",
+          "cta": "See Details",
+          "destination": "BEZREALITKY.CZ (https://www.bezrealitky.cz/nemovitosti-byty-domy/1080772-nabidka-prodej-domu-tuchorice)",
+          "image_url": null,
+          "multiple_versions": false,
+          "carousel_cards": 10,
+          "property": {
+            "type": "Prodej domu",
+            "price": "9 850 000 Kč",
+            "location": "Tuchořice, Ústecký kraj"
+          }
+        },
+        {
+          "library_id": "2892320841167125",
+          "start_date": "2026-11-05",
+          "platforms": null,
+          "variants_count": 1,
+          "format": "carousel",
+          "primary_text": "Prodej moderního bytu 2+kk s 19,72 m² venkovních ploch a vlastním parkovacím stáním – Praha 10, Horní Měcholupy\n\nNabízíme k prodeji prostorný a moderní byt o dispozici 2+kk s užitnou plochou 65,5 m², situovaný v 10. nadzemním podlaží novostavby z roku 2015 v oblíbené rezidenční lokalitě Praha 10 – Horní Měcholupy.\n\nJedním z největších benefitů této nemovitosti jsou velkorysé venkovní prostory o celkové výměře 19,72 m². K bytu náleží dvě prostorné zasklené lodžie o výměrách 8,5 m² a 8,82 m² a balkon o velikosti 2,4 m². Tyto prostory výrazně rozšiřují obytnou část bytu a poskytují ideální místo pro ranní kávu, relaxaci nebo posezení s rodinou a přáteli po většinu roku.🏠\n📍Mantovská, Praha - Horní Měcholupy\n🔑9 495 000 Kč\n\n👀 Více informací exkluzivně na: https://www.bezrealitky.cz/nemovitosti-byty-domy/1038480-nabidka-prodej-bytu-mantovska-praha",
+          "headlines": [
+            "Prodej Bytu"
+          ],
+          "link_description": "Mantovská, Praha - Horní Měcholupy",
+          "cta": "See Details",
+          "destination": "BEZREALITKY.CZ (https://www.bezrealitky.cz/nemovitosti-byty-domy/1038480-nabidka-prodej-bytu-mantovska-praha)",
+          "image_url": null,
+          "multiple_versions": false,
+          "carousel_cards": 10,
+          "property": {
+            "type": "Prodej Bytu",
+            "price": "9 495 000 Kč",
+            "location": "Mantovská, Praha - Horní Měcholupy"
+          }
+        },
+        {
+          "library_id": "4197280973901171",
+          "start_date": "2026-10-21",
+          "platforms": null,
+          "variants_count": 1,
+          "format": "carousel",
+          "primary_text": "Nabízíme k prodeji prostorný byt v osobním vlastnictví o dispozici 3+kk a podlahové ploše 71,11 m² dle údajů evidovaných v katastru nemovitostí, který se nachází ve 3. patře cihlového domu s výtahem v oblíbené lokalitě Praha 6 – Střešovice. K bytu dále náleží lodžie o ploše 1,77 m², jehož výměra není započtena do podlahové plochy bytu.🏠\n📍Za Hládkovem, Praha - Střešovice\n🔑 11 290 000 Kč\n\n👀 Více informací exkluzivně na: https://www.bezrealitky.cz/nemovitosti-byty-domy/1054276-nabidka-prodej-bytu-za-hladkovem-praha",
+          "headlines": [
+            "Prodej bytu"
+          ],
+          "link_description": "Za Hládkovem, Praha - Střešovice",
+          "cta": "See Details",
+          "destination": "BEZREALITKY.CZ (https://www.bezrealitky.cz/nemovitosti-byty-domy/1054276-nabidka-prodej-bytu-za-hladkovem-praha)",
+          "image_url": null,
+          "multiple_versions": false,
+          "carousel_cards": 10,
+          "property": {
+            "type": "Prodej bytu",
+            "price": "11 290 000 Kč",
+            "location": "Za Hládkovem, Praha - Střešovice"
+          }
+        },
+        {
+          "library_id": "2310467913081658",
+          "start_date": "2026-11-10",
+          "platforms": null,
+          "variants_count": 1,
+          "format": "carousel",
+          "primary_text": "Nabízíme k prodeji prostorný byt v osobním vlastnictví o dispozici 4+kk a podlahové ploše 88,9 m², s lodžií 2,5 m² a sklepem cca 3 m², situovaný ve vyvýšeném přízemí revitalizovaného panelového domu s výtahem a bezbariérovým přístupem, v lokalitě Kladno – Kročehlavy.🏠\n📍Litevská, Kladno - Kročehlavy, Středočeský kraj\n🔑8 490 000 Kč\n\n👀 Více informací exkluzivně na: https://www.bezrealitky.cz/nemovitosti-byty-domy/1078487-nabidka-prodej-bytu-litevska-kladno",
+          "headlines": [
+            "Prodej bytu"
+          ],
+          "link_description": "Litevská, Kladno - Kročehlavy, Středočeský kraj",
+          "cta": "See Details",
+          "destination": "BEZREALITKY.CZ (https://www.bezrealitky.cz/nemovitosti-byty-domy/1078487-nabidka-prodej-bytu-litevska-kladno)",
+          "image_url": null,
+          "multiple_versions": false,
+          "carousel_cards": 10,
+          "property": {
+            "type": "Prodej bytu",
+            "price": "8 490 000 Kč",
+            "location": "Litevská, Kladno - Kročehlavy, Středočeský kraj"
+          }
+        },
+        {
+          "library_id": "1898512314297214",
+          "start_date": "2026-11-12",
+          "platforms": null,
+          "variants_count": 1,
+          "format": "carousel",
+          "primary_text": "Nabízíme k prodeji světlý a prostorný byt v osobním vlastnictví o dispozici 3+1 a celkové výměře 68,35 m² včetně sklepní kóje o velikosti 3,46 m². Byt se nachází ve 3. nadzemním podlaží čtyřpodlažního bytového domu v ulici Horní ve Frenštátě pod Radhoštěm, v příjemné lokalitě nedaleko centra města.🏠\n📍 Horní, Frenštát pod Radhoštěm, Moravskoslezský kraj🔑3 990 000 Kč\n\n👀 Více informací exkluzivně na: https://www.bezrealitky.cz/nemovitosti-byty-domy/1085691-nabidka-prodej-bytu-horni-frenstat-pod-radhostem",
+          "headlines": [
+            "Prodej bytu"
+          ],
+          "link_description": "Horní, Frenštát pod Radhoštěm, Moravskoslezský kraj",
+          "cta": "See Details",
+          "destination": "BEZREALITKY.CZ (https://www.bezrealitky.cz/nemovitosti-byty-domy/1085691-nabidka-prodej-bytu-horni-frenstat-pod-radhostem)",
+          "image_url": null,
+          "multiple_versions": false,
+          "carousel_cards": 10,
+          "property": {
+            "type": "Prodej bytu",
+            "price": "3 990 000 Kč",
+            "location": "Horní, Frenštát pod Radhoštěm, Moravskoslezský kraj"
+          }
+        },
+        {
+          "library_id": "1551227116308857",
+          "start_date": "2026-08-04",
+          "platforms": null,
+          "variants_count": 3,
+          "format": "image",
+          "primary_text": "Prodávejte s profíky, ale bez 5% provize. Kompletní servis a právní jistota za férových 1,5 % + DPH.",
+          "headlines": [
+            "Odměna jen 1,5 % + DPH. Neplaťte 5 % jinde."
+          ],
+          "link_description": "Bezpečně a bez starostí.",
+          "cta": "Learn More",
+          "destination": null,
+          "image_url": null,
+          "multiple_versions": true
+        },
+        {
+          "library_id": "2074105133266161",
+          "start_date": "2026-11-10",
+          "platforms": null,
+          "variants_count": 1,
+          "format": "carousel",
+          "primary_text": "Nabízíme k prodeji byt v osobním vlastnictví o dispozici 1+kk a podlahové ploše 25,8 m², který se nachází ve 2. nadzemním podlaží moderního bytového domu River House v ulici Kavaleristů v Olomouci. Součástí bytu je prostorná lodžie o výměře 5,58 m² s výhledem směrem k řece a okolní zeleni. Díky své poloze a praktické dispozici je nemovitost vhodná jak pro vlastní bydlení, tak jako investiční příležitost k pronájmu.🏠\n📍Kavaleristů, Olomouc - Hodolany, Olomoucký kraj\n🔑3 790 000 Kč\n\n👀 Více informací exkluzivně na: https://www.bezrealitky.cz/nemovitosti-byty-domy/1082492-nabidka-prodej-bytu-kavaleristu-olomouc",
+          "headlines": [
+            "Prodej bytu"
+          ],
+          "link_description": "Kavaleristů, Olomouc - Hodolany, Olomoucký kraj",
+          "cta": "See Details",
+          "destination": "BEZREALITKY.CZ (https://www.bezrealitky.cz/nemovitosti-byty-domy/1082492-nabidka-prodej-bytu-kavaleristu-olomouc)",
+          "image_url": null,
+          "multiple_versions": false,
+          "carousel_cards": 10,
+          "property": {
+            "type": "Prodej bytu",
+            "price": "3 790 000 Kč",
+            "location": "Kavaleristů, Olomouc - Hodolany, Olomoucký kraj"
+          }
+        },
+        {
+          "library_id": "2581907869293489",
+          "start_date": "2026-11-19",
+          "platforms": null,
+          "variants_count": 1,
+          "format": "carousel",
+          "primary_text": "Nabízíme k prodeji světlý a prostorný byt v osobním vlastnictví o dispozici 2+1 a celkové ploše 66,5 m² včetně zasklené lodžie o výměře přibližně 9 m², který se nachází v 8., posledním nadzemním podlaží kompletně revitalizovaného bytového domu v ulici Ořechová, v oblíbené lokalitě Severní Terasa v Ústí nad Labem.🏠\n📍 Ořechová, Ústí nad Labem, Ústecký kraj\n🔑3 290 000 Kč\n\n👀 Více informací exkluzivně na: https://www.bezrealitky.cz/nemovitosti-byty-domy/1087482-nabidka-prodej-bytu-orechova-usti-nad-labem",
+          "headlines": [
+            "Prodej bytu"
+          ],
+          "link_description": "Ořechová, Ústí nad Labem, Ústecký kraj",
+          "cta": "See Details",
+          "destination": "BEZREALITKY.CZ (https://www.bezrealitky.cz/nemovitosti-byty-domy/1087482-nabidka-prodej-bytu-orechova-usti-nad-labem)",
+          "image_url": null,
+          "multiple_versions": false,
+          "carousel_cards": 10,
+          "property": {
+            "type": "Prodej bytu",
+            "price": "3 290 000 Kč",
+            "location": "Ořechová, Ústí nad Labem, Ústecký kraj"
+          }
+        },
+        {
+          "library_id": "1645036037632240",
+          "start_date": "2026-08-04",
+          "platforms": null,
+          "variants_count": 1,
+          "format": "image",
+          "primary_text": "Dnes už se domy prodávají jinak. Chytře, s kompletním servisem a bez zbytečných starostí. Vy ukážete domov. Bezrealitky Komfort zařídí všechno ostatní.",
+          "headlines": [
+            "Platíte až po úspěšném prodeji."
+          ],
+          "link_description": "Bezpečně a bez starostí.",
+          "cta": "Learn More",
+          "destination": null,
+          "image_url": null,
+          "multiple_versions": true
+        },
+        {
+          "library_id": "1817395829705018",
+          "start_date": "2026-08-04",
+          "platforms": null,
+          "variants_count": 1,
+          "format": "image",
+          "primary_text": "Když prodáváte svůj domov, znáte každý detail, který stojí za zmínku. Se službou Komfort máte za sebou tým specialistů, kteří pohlídají celý proces prodeje.",
+          "headlines": [
+            "Platíte až po úspěšném prodeji."
+          ],
+          "link_description": "Bezpečně a bez starostí.",
+          "cta": "Learn More",
+          "destination": null,
+          "image_url": null,
+          "multiple_versions": true
+        },
+        {
+          "library_id": "1980953736642217",
+          "start_date": "2026-12-01",
+          "platforms": null,
+          "variants_count": 1,
+          "format": "carousel",
+          "primary_text": "Nabízíme k prodeji světlý byt v osobním vlastnictví o podlahové ploše 48,6 m², který se nachází ve 2. nadzemním podlaží revitalizovaného bytového domu v ulici Jana Zajíce v Pardubicích, v lokalitě Dubina. K bytu dále náleží lodžie o výměře 3,2 m².🏠\n📍Jana Zajíce, Pardubice - Studánka, Pardubický kraj\n🔑4 450 000 Kč\n\n👀 Více informací exkluzivně na: https://www.bezrealitky.cz/nemovitosti-byty-domy/1094040-nabidka-prodej-bytu-jana-zajice-pardubice",
+          "headlines": [
+            "Prodej bytu"
+          ],
+          "link_description": "Jana Zajíce, Pardubice - Studánka, Pardubický kraj",
+          "cta": "See Details",
+          "destination": "BEZREALITKY.CZ (https://www.bezrealitky.cz/nemovitosti-byty-domy/1094040-nabidka-prodej-bytu-jana-zajice-pardubice)",
+          "image_url": null,
+          "multiple_versions": false,
+          "carousel_cards": 10,
+          "property": {
+            "type": "Prodej bytu",
+            "price": "4 450 000 Kč",
+            "location": "Jana Zajíce, Pardubice - Studánka, Pardubický kraj"
+          }
+        },
+        {
+          "library_id": "1670524244567063",
+          "start_date": "2026-12-04",
+          "platforms": null,
+          "variants_count": 1,
+          "format": "carousel",
+          "primary_text": "Nabízíme k prodeji světlý a prakticky řešený byt v osobním vlastnictví o dispozici 2+kk a podlahové ploše 39,8 m², který se nachází ve 3. patře revitalizovaného bytového domu na sídlišti Hůrka v Kralupech nad Vltavou.🏠\n📍sídl. Hůrka, Kralupy nad Vltavou, Středočeský kraj\n🔑 4 500 000 Kč\n\n👀 Více informací exkluzivně na: https://www.bezrealitky.cz/nemovitosti-byty-domy/1095303-nabidka-prodej-bytu-sidl-hurka-kralupy-nad-vltavou",
+          "headlines": [
+            "Prodej bytu"
+          ],
+          "link_description": "sídl. Hůrka, Kralupy nad Vltavou, Středočeský kraj",
+          "cta": "See Details",
+          "destination": "BEZREALITKY.CZ (https://www.bezrealitky.cz/nemovitosti-byty-domy/1095303-nabidka-prodej-bytu-sidl-hurka-kralupy-nad-vltavou)",
+          "image_url": null,
+          "multiple_versions": false,
+          "carousel_cards": 10,
+          "property": {
+            "type": "Prodej bytu",
+            "price": "4 500 000 Kč",
+            "location": "sídl. Hůrka, Kralupy nad Vltavou, Středočeský kraj"
+          }
+        },
+        {
+          "library_id": "984354834509756",
+          "start_date": "2026-12-10",
+          "platforms": null,
+          "variants_count": 1,
+          "format": "carousel",
+          "primary_text": "Nabízíme k prodeji útulný, kompletně zrekonstruovaný a vybavený byt v osobním vlastnictví o dispozici 1+kk a podlahové ploše 28,9 m², který se nachází ve 2 nadzemním podlaží šestipodlažního bytového domu s výtahem v ulici Biskupcova na pražském Žižkově. Díky svému praktickému uspořádání, technickému stavu a výborné dopravní dostupnosti je byt vhodný jak pro vlastní bydlení, tak jako investiční příležitost k pronájmu.🏠\n📍Biskupcova, Praha - Žižkov\n🔑5 890 000 Kč\n\n👀 Více informací exkluzivně na: https://www.bezrealitky.cz/nemovitosti-byty-domy/1069904-nabidka-prodej-bytu-biskupcova-praha",
+          "headlines": [
+            "Prodej bytu"
+          ],
+          "link_description": "Biskupcova, Praha - Žižkov",
+          "cta": "See Details",
+          "destination": "BEZREALITKY.CZ (https://www.bezrealitky.cz/nemovitosti-byty-domy/1069904-nabidka-prodej-bytu-biskupcova-praha)",
+          "image_url": null,
+          "multiple_versions": false,
+          "carousel_cards": 10,
+          "property": {
+            "type": "Prodej bytu",
+            "price": "5 890 000 Kč",
+            "location": "Biskupcova, Praha - Žižkov"
+          }
+        },
+        {
+          "library_id": "3488649647965453",
+          "start_date": "2026-08-23",
+          "platforms": null,
+          "variants_count": 3,
+          "format": "video",
+          "primary_text": "Prodávejte s profíky, ale bez 5% provize. Kompletní servis a právní jistota za férových 1,5 % + DPH.",
+          "headlines": [],
+          "link_description": "",
+          "cta": null,
+          "destination": null,
+          "image_url": null,
+          "multiple_versions": false,
+          "note": "headline/description/CTA not shown in grid text"
+        },
+        {
+          "library_id": "1570808934420929",
+          "start_date": "2026-08-23",
+          "platforms": null,
+          "variants_count": 3,
+          "format": "video",
+          "primary_text": "Prodávejte s profíky, ale bez 5% provize. Kompletní servis a právní jistota za férových 1,5 % + DPH.",
+          "headlines": [
+            "Odměna jen 1,5 % + DPH. Neplaťte 5 % jinde."
+          ],
+          "link_description": "Bezpečně a bez starostí.",
+          "cta": "See Details",
+          "destination": null,
+          "image_url": null,
+          "multiple_versions": true
+        },
+        {
+          "library_id": "1074738661666198",
+          "start_date": "2026-08-23",
+          "platforms": null,
+          "variants_count": 3,
+          "format": "video",
+          "primary_text": "Prodávejte s profíky, ale bez 5% provize. Kompletní servis a právní jistota za férových 1,5 % + DPH.",
+          "headlines": [
+            "Odměna jen 1,5 % + DPH. Neplaťte 5 % jinde."
+          ],
+          "link_description": "Bezpečně a bez starostí.",
+          "cta": "See Details",
+          "destination": null,
+          "image_url": null,
+          "multiple_versions": true
+        },
+        {
+          "library_id": "2022043888440964",
+          "start_date": "2026-08-23",
+          "platforms": null,
+          "variants_count": 3,
+          "format": "video",
+          "primary_text": "Prodávejte s profíky, ale bez 5% provize. Kompletní servis a právní jistota za férových 1,5 % + DPH.",
+          "headlines": [
+            "Odměna jen 1,5 % + DPH. Neplaťte 5 % jinde."
+          ],
+          "link_description": "Bezpečně a bez starostí.",
+          "cta": "See Details",
+          "destination": null,
+          "image_url": null,
+          "multiple_versions": true
+        },
+        {
+          "library_id": "1026014583661164",
+          "start_date": "2026-08-04",
+          "platforms": null,
+          "variants_count": 2,
+          "format": "image",
+          "primary_text": "Neprodávejte pod cenou. Díky našim datům nastavíme strategii tak, abyste získali maximum. Full servis, právní ochrana a provize jen 1,5 % + DPH.",
+          "headlines": [
+            "Prodáme váš dům za nejvyšší cenu."
+          ],
+          "link_description": "Kompletní právní servis v ceně.",
+          "cta": "Learn More",
+          "destination": null,
+          "image_url": null,
+          "multiple_versions": true
+        },
+        {
+          "library_id": "1058815543499990",
+          "start_date": "2026-08-04",
+          "platforms": null,
+          "variants_count": 2,
+          "format": "image",
+          "primary_text": "Neprodávejte pod cenou. Díky našim datům nastavíme strategii tak, abyste získali maximum. Full servis, právní ochrana a provize jen 1,5 % + DPH.",
+          "headlines": [
+            "Prodáme váš dům za nejvyšší cenu."
+          ],
+          "link_description": "Kompletní právní servis v ceně.",
+          "cta": "Learn More",
+          "destination": null,
+          "image_url": null,
+          "multiple_versions": true
+        },
+        {
+          "library_id": "1663484478758535",
+          "start_date": "2026-10-21",
+          "platforms": null,
+          "variants_count": 1,
+          "format": "image",
+          "primary_text": "Neprodávejte pod cenou. Díky našim datům nastavíme strategii tak, abyste získali maximum. Full servis, právní ochrana a provize jen 1,5 % + DPH.",
+          "headlines": [
+            "Prodáme váš dům za nejvyšší cenu."
+          ],
+          "link_description": "Kompletní právní servis v ceně.",
+          "cta": "Learn More",
+          "destination": null,
+          "image_url": null,
+          "multiple_versions": true
+        },
+        {
+          "library_id": "1055477144189635",
+          "start_date": "2026-08-04",
+          "platforms": null,
+          "variants_count": 2,
+          "format": "image",
+          "primary_text": "Neprodávejte pod cenou. Díky našim datům nastavíme strategii tak, abyste získali maximum. Full servis, právní ochrana a provize jen 1,5 % + DPH.",
+          "headlines": [
+            "Prodáme váš dům za nejvyšší cenu."
+          ],
+          "link_description": "Kompletní právní servis v ceně.",
+          "cta": "Learn More",
+          "destination": null,
+          "image_url": null,
+          "multiple_versions": true
+        },
+        {
+          "library_id": "2187596048847161",
+          "start_date": "2026-10-21",
+          "platforms": null,
+          "variants_count": 1,
+          "format": "image",
+          "primary_text": "Neprodávejte pod cenou. Díky našim datům nastavíme strategii tak, abyste získali maximum. Full servis, právní ochrana a provize jen 1,5 % + DPH.",
+          "headlines": [
+            "Prodáme váš dům za nejvyšší cenu."
+          ],
+          "link_description": "Kompletní právní servis v ceně.",
+          "cta": "Learn More",
+          "destination": null,
+          "image_url": null,
+          "multiple_versions": true
+        },
+        {
+          "library_id": "1346102484365994",
+          "start_date": "2026-08-04",
+          "platforms": null,
+          "variants_count": 1,
+          "format": "image",
+          "primary_text": "Neplaťte za sliby, plaťte za výsledek. U služby Komfort nehradíte nic předem. Naši odměnu 1,5 % + DPH platíte až po úspěšném prodeji a připsání peněz.",
+          "headlines": [
+            "Platíte až po úspěšném prodeji."
+          ],
+          "link_description": "Bezpečně a bez starostí.",
+          "cta": "Learn More",
+          "destination": null,
+          "image_url": null,
+          "multiple_versions": true
+        },
+        {
+          "library_id": "1794926938258134",
+          "start_date": "2026-12-11",
+          "platforms": null,
+          "variants_count": 1,
+          "format": "carousel",
+          "primary_text": "Nabízíme k prodeji prostorný rodinný dům o dispozici 4+1, podlahové ploše přibližně 190 m² a celkové výměře pozemků 1 976 m², který se nachází v obci Lobendava v okrese Děčín, v malebné krajině Šluknovského výběžku. Nemovitost prošla v posledních letech řadou rekonstrukčních úprav a nabízí příjemné zázemí pro rodinné bydlení i rekreaci s možností dokončení dalších úprav podle představ nového majitele.🏠\n📍Lobendava, Ústecký kraj\n🔑3 190 000 Kč\n\n👀 Více informací exkluzivně na: https://www.bezrealitky.cz/nemovitosti-byty-domy/1097717-nabidka-prodej-domu",
+          "headlines": [
+            "Prodej domu"
+          ],
+          "link_description": "Lobendava, Ústecký kraj",
+          "cta": "See Details",
+          "destination": "BEZREALITKY.CZ (https://www.bezrealitky.cz/nemovitosti-byty-domy/1097717-nabidka-prodej-domu)",
+          "image_url": null,
+          "multiple_versions": false,
+          "carousel_cards": 10,
+          "property": {
+            "type": "Prodej domu",
+            "price": "3 190 000 Kč",
+            "location": "Lobendava, Ústecký kraj"
+          }
+        },
+        {
+          "library_id": "1378886566966020",
+          "start_date": "2026-08-23",
+          "platforms": null,
+          "variants_count": 3,
+          "format": "video",
+          "primary_text": "Prodávejte s profíky, ale bez 5% provize. Kompletní servis a právní jistota za férových 1,5 % + DPH.",
+          "headlines": [],
+          "link_description": "",
+          "cta": null,
+          "destination": null,
+          "image_url": null,
+          "multiple_versions": false,
+          "note": "headline/description/CTA not shown in grid text"
+        },
+        {
+          "library_id": "1880161669683580",
+          "start_date": "2026-12-20",
+          "platforms": null,
+          "variants_count": 1,
+          "format": "image",
+          "primary_text": "Milý Ježíšku, letos si nepřeju nic velkého. Jen ať nájem chodí včas, nájemník je spolehlivý a nikdo mi na Štědrý den nevolá, že kape kohoutek. 🎄\n\nTakový dopis by napsal skoro každý, kdo pronajímá byt. S Bezrealitky Správce ho psát nemusíte. Byt si od Vás pronajmeme a nájem Vám pošleme dopředu, každý měsíc, i když nájemník zrovna nezaplatí.\n\nNájemníky prověříme, smlouvy připravíme a opravy, kontroly bytu i vyúčtování služeb vyřešíme za Vás. Vy si u stromečku jen zkontrolujete účet.\n\n👉 https://www.bezrealitky.cz/pronajem-bez-starosti-tvuj-spravce",
+          "headlines": [],
+          "link_description": null,
+          "cta": null,
+          "destination": null,
+          "image_url": null,
+          "multiple_versions": false,
+          "note": "text-only post-style card; no headline/description/CTA shown"
+        },
+        {
+          "library_id": "1425550846317876",
+          "start_date": "2026-12-20",
+          "platforms": null,
+          "variants_count": 1,
+          "format": "image",
+          "primary_text": "Milý Ježíšku, letos si nepřeju nic velkého. Jen ať nájem chodí včas, nájemník je spolehlivý a nikdo mi na Štědrý den nevolá, že kape kohoutek. 🎄\n\nTakový dopis by napsal skoro každý, kdo pronajímá byt. S Bezrealitky Správce ho psát nemusíte. Byt si od Vás pronajmeme a nájem Vám pošleme dopředu, každý měsíc, i když nájemník zrovna nezaplatí.\n\nNájemníky prověříme, smlouvy připravíme a opravy, kontroly bytu i vyúčtování služeb vyřešíme za Vás. Vy si u stromečku jen zkontrolujete účet.\n\n👉 https://www.bezrealitky.cz/pronajem-bez-starosti-tvuj-spravce",
+          "headlines": [],
+          "link_description": null,
+          "cta": null,
+          "destination": null,
+          "image_url": null,
+          "multiple_versions": false,
+          "note": "text-only post-style card; no headline/description/CTA shown"
+        },
+        {
+          "library_id": "1492405849525757",
+          "start_date": "2026-12-20",
+          "platforms": null,
+          "variants_count": 1,
+          "format": "image",
+          "primary_text": "Milý Ježíšku, letos si nepřeju nic velkého. Jen ať nájem chodí včas, nájemník je spolehlivý a nikdo mi na Štědrý den nevolá, že kape kohoutek. 🎄\n\nTakový dopis by napsal skoro každý, kdo pronajímá byt. S Bezrealitky Správce ho psát nemusíte. Byt si od Vás pronajmeme a nájem Vám pošleme dopředu, každý měsíc, i když nájemník zrovna nezaplatí.\n\nNájemníky prověříme, smlouvy připravíme a opravy, kontroly bytu i vyúčtování služeb vyřešíme za Vás. Vy si u stromečku jen zkontrolujete účet.\n\n👉 https://www.bezrealitky.cz/pronajem-bez-starosti-tvuj-spravce",
+          "headlines": [],
+          "link_description": null,
+          "cta": null,
+          "destination": null,
+          "image_url": null,
+          "multiple_versions": false,
+          "note": "text-only post-style card; no headline/description/CTA shown"
+        },
+        {
+          "library_id": "28017413117947715",
+          "start_date": "2026-08-04",
+          "platforms": null,
+          "variants_count": 3,
+          "format": "image",
+          "primary_text": "Prodávejte s profíky, ale bez 5% provize. Kompletní servis a právní jistota za férových 1,5 % + DPH.",
+          "headlines": [
+            "Odměna jen 1,5 % + DPH. Neplaťte 5 % jinde."
+          ],
+          "link_description": "Bezpečně a bez starostí.",
+          "cta": "Learn More",
+          "destination": null,
+          "image_url": null,
+          "multiple_versions": true
+        },
+        {
+          "library_id": "2228975437902123",
+          "start_date": "2026-08-04",
+          "platforms": null,
+          "variants_count": 3,
+          "format": "image",
+          "primary_text": "Prodávejte s profíky, ale bez 5% provize. Kompletní servis a právní jistota za férových 1,5 % + DPH.",
+          "headlines": [
+            "Odměna jen 1,5 % + DPH. Neplaťte 5 % jinde."
+          ],
+          "link_description": "Bezpečně a bez starostí.",
+          "cta": "Learn More",
+          "destination": null,
+          "image_url": null,
+          "multiple_versions": true
+        }
+      ]
+    },
+    {
+      "name": "Bazoš",
+      "page_id": "505466119635749",
+      "active_ads_cz": 0,
+      "keyword_bazos_cz_results": 15,
+      "ads": []
+    }
+  ]
+}
