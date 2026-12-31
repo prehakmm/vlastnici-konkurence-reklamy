@@ -1,0 +1,190 @@
+{
+  "date": "2026-12-31",
+  "lead": "Ze 43 zachycených karet k 31. 12. 2026 jich 26 běží déle než 90 dní. Medián je 130 dní, průměr 99,7 dne. Nejdéle pořád drží tři karty pro prodávajícího, teď 155 dní. Od 24. 12. skončily tři vánoční karty služby Bezrealitky Správce, poslední karta Premium profilu a jeden konkrétní inzerát. Přibylo pět videí z 24. 12. s přáním k Vánocům a do roku 2027, která nenabízejí žádnou konkrétní službu. Ad Library v ČR uvádí 57 aktivních reklam, tenhle rozbor je jen ze zachycených karet.",
+  "cards": [
+    {
+      "label": "Nejdelší běh",
+      "value": "155 dní",
+      "note": "Tři karty od 29. 7. 2026. Dvě jsou o prodeji napřímo a bez provize."
+    },
+    {
+      "label": "Komfort",
+      "value": "medián 149 dní",
+      "note": "22 z 24 karet běží přes 90 dní. Průměr je 136,2 dne, nejkratší Komfort má 71 dní."
+    },
+    {
+      "label": "Konkrétní inzeráty",
+      "value": "medián 45,5 dne",
+      "note": "10 karuselů, průměr 41,8 dne. Nejdelší inzerát má 71 dní, nejkratší 20."
+    },
+    {
+      "label": "Nová přání k roku 2027",
+      "value": "5 nových videí",
+      "note": "Pět videí z 24. 12. se stejným přáním, 7 dní, celkem 8 variant. Žádné nemá ve snímku nadpis a žádné neobsahuje nabídku služby."
+    }
+  ],
+  "sections": [
+    {
+      "id": "works",
+      "title": "Co vypadá účinně",
+      "summary": "Číslo 1,5 % proti 5 %, strach z ošizení a platba až po prodeji běží dál i přes svátky. Všech 24 karet Komfortu zůstalo zapnutých.",
+      "paragraphs": [
+        "Délka běhu není dosah. Snímek obsahuje jen texty a data spuštění reklam, žádné údaje o zobrazeních, proklicích ani konverzích. Ze snímku tedy nejde číst výkon. Proxy zůstává jiné: co inzerent po měsících nevypne.",
+        "Nejstarší vrstva od 29. 7. má 155 dní a žádná z jejích tří karet za týden neskončila. Dvě karty mluví o obchodu napřímo a bez provize nebo o kompletním servisu bez makléře, třetí slibuje smlouvy od advokátů, úschovu a správu pronájmu. Jedna z těch karet má pořád prázdný primární text a táhne ji jen nadpis. Krátký slib tedy stačí, aby kreativa zůstala zapnutá přes pět měsíců.",
+        "Od 4. 8. pokračuje Komfort, teď 149 dní. Deset karet opakuje tutéž větu o profících bez 5% provize, stejně jako minule. Číslo je konkrétní: 1,5 % + DPH proti 5 % jinde, a stojí i v nadpisu. Další karty straší ošizením nebo prodejem pod cenou a čtyři mají nadpis, že se platí až po úspěšném prodeji. Tyhle argumenty běží beze změny i v týdnu mezi Vánocemi a koncem roku.",
+        "Formát staré vrstvy je převážně statický obrázek a anglická výzva Learn More. Videa Komfortu startují 23. 8. a mají 130 dní. Všech 24 karet Komfortu běží dál, včetně dvou říjnových se 71 dny. Pro pronajímatele zbyla jediná karta se zárukou nájmu („i když je byt prázdný“) od 23. 9., která má 99 dní. Sezónní karty Správce na rozdíl od ní skončily.",
+        "Nová videa z 24. 12. jsou čistě značková. Spojují Vánoce se světlem doma a do roku 2027 přejí bydlení, které se stane domovem. Podobný motiv domova má i starší karta Komfortu od 4. 8.: prodávající zná každý detail svého domova. U nových videí, která běží teprve 7 dní, se z délky běhu zatím nedá nic usuzovat."
+      ],
+      "citations": [
+        {
+          "library_id": "1031610653058162",
+          "quote": "Na bezrealitky obchodujete napřímo, bez provize a vaše peníze zůstanou vám.",
+          "meta": "155 dní od 29. 7. · obrázek · Learn More · nadpis „Nemovitost bez provize pro realitku“"
+        },
+        {
+          "library_id": "4562023080741794",
+          "quote": "Kompletní servis bez makléře",
+          "meta": "155 dní od 29. 7. · obrázek · primární text prázdný · popis „Ušetřete statisíce na Bezrealitky.cz“"
+        },
+        {
+          "library_id": "1408231274494230",
+          "quote": "Prodávejte s profíky, ale bez 5% provize. Kompletní servis a právní jistota za férových 1,5 % + DPH.",
+          "meta": "149 dní od 4. 8. · obrázek · 2 varianty · nadpis „Odměna jen 1,5 % + DPH. Neplaťte 5 % jinde.“"
+        },
+        {
+          "library_id": "2103291923923992",
+          "quote": "Prodáváte nemovitost? Nenechte se oškubat.",
+          "meta": "149 dní od 4. 8. · obrázek · 3 varianty · nadpis „Komfort od Bezrealitky“"
+        },
+        {
+          "library_id": "1346102484365994",
+          "quote": "Naši odměnu 1,5 % + DPH platíte až po úspěšném prodeji a připsání peněz.",
+          "meta": "149 dní od 4. 8. · obrázek · 1 varianta · nadpis „Platíte až po úspěšném prodeji.“"
+        },
+        {
+          "library_id": "4704478389829778",
+          "quote": "Nájem na účtu každý měsíc — i když je byt prázdný.",
+          "meta": "99 dní od 23. 9. · obrázek · jediná zbylá karta pro pronajímatele"
+        }
+      ]
+    },
+    {
+      "id": "weak",
+      "title": "Co je slabé nebo chybí",
+      "summary": "Všechny nové reklamy jsou jen přání bez nabídky, opakují se stejné věty a z inzerce zmizel Premium profil pro nájemníky.",
+      "paragraphs": [
+        "Pět nových videí říká totéž. Tři přidávají hashtagy #bezrealitky #pf2027 #vanoce #bydleni, dvě jsou bez nich. Text neobsahuje cenu, výhodu ani výzvu k prodeji či pronájmu. Žádné z videí nemá ve snímku nadpis ani popis odkazu a jen jedno má výzvu See Details. Snímek zachycuje pouze text, samotný obraz videa v něm není. První věta mluví o Vánocích, které už proběhly, a videa přesto běží i 31. 12.",
+        "Dlouho běžící texty se mezi sebou skoro netestují. Deset karet nese stejnou větu „Prodávejte s profíky, ale bez 5% provize“ a šest dalších větu „Neprodávejte pod cenou.“ Z délky běhu nejde poznat, jestli drží číslo, strach z ošizení, nebo platba až potom. Odlišných kreativ je 28, minulý týden jich bylo 29.",
+        "Výzvy k akci jsou pořád anglické: Learn More na 18 kartách, See Details na 18 a „See details“ na jedné. Šest karet nemá výzvu ve snímku vůbec, minule to bylo pět.",
+        "Ve snímku už není žádná karta Premium profilu. Poslední video pro nájemníky, které k 24. 12. běželo 92 dní, zmizelo. Skončily i tři vánoční karty Správce z 20. 12. Pro pronajímatele tak zbývá jediná karta. Konkrétní cenu správy ani ta neuvádí, jen nabízí nezávaznou kalkulaci. Snímek neukazuje, proč karty skončily.",
+        "Konkrétních inzerátů je 10 a všechny jsou karusely. Medián 45,5 dne, nejdelší 71, nejkratší 20. Za týden žádný nový nepřibyl. Texty popisují dispozici, metry, lokalitu a cenu, ne důvod jít na Bezrealitky. Dva karusely mají ve snímku 9 karet místo 10, texty inzerátů zůstaly stejné. Vedle sebe dál běží nabídka obchodu napřímo bez provize a placený Komfort za 1,5 % + DPH. Bazoš nemá v tomhle snímku žádnou kartu."
+      ],
+      "citations": [
+        {
+          "library_id": "1735237084913527",
+          "quote": "Přejeme Vám klidné svátky a v roce 2027 bydlení, které se stane vaším domovem.",
+          "meta": "7 dní od 24. 12. · nové video · 2 varianty · bez nadpisu, popisu a výzvy ve snímku"
+        },
+        {
+          "library_id": "1887637399025483",
+          "quote": "#bezrealitky #pf2027 #vanoce #bydleni",
+          "meta": "7 dní od 24. 12. · nové video · jediné z nových s výzvou See Details"
+        },
+        {
+          "library_id": "27842894508655544",
+          "quote": "Smlouvy od advokátů, bezpečná úschova peněz i správa pronájmu stojí za vámi.",
+          "meta": "155 dní od 29. 7. · video · 2 varianty · nadpis „Vaše nemovitost, vaše pravidla“ · bez ceny"
+        },
+        {
+          "library_id": "2074105133266161",
+          "quote": "Nabízíme k prodeji byt v osobním vlastnictví o dispozici 1+kk a podlahové ploše 25,8 m²",
+          "meta": "51 dní od 10. 11. · karusel · Olomouc · 9 karet, minule 10"
+        }
+      ]
+    },
+    {
+      "id": "improve",
+      "title": "Co by šlo v jejich textech zpřesnit",
+      "summary": "Po svátcích vyměnit přání za nabídku do nového roku, jeden slib na kartu, česká výzva a věta služby nad inzerát.",
+      "paragraphs": [
+        "Přání z 24. 12. by po 1. 1. 2027 mělo ustoupit nabídce, nebo aspoň přidat krok, který může čtenář udělat. Nadpis a stejná výzva u všech videí by doplnily to, co v textu chybí. Pět videí se stejným sdělením navíc neukazuje, která varianta funguje.",
+        "U klonů Komfortu by stálo za to nechat dlouho běžet jen jeden slib na kartu. Teď se z délky běhu nedá poznat, jestli drží 1,5 %, „nenechte se oškubat“, nebo „platíte až po úspěšném prodeji“.",
+        "Výzva Learn More k větě o 1,5 % nic nepřidá. Česká a konkrétní by řekla, co se stane po kliknutí, třeba že si čtenář spočítá odměnu. Kalkulaci zmiňuje jen karta pro pronajímatele.",
+        "Karta bez primárního textu unese nadpis „Kompletní servis bez makléře“, ale tělo je prázdné místo na větu, kterou sesterská karta už říká: obchod napřímo a peníze zůstanou vám.",
+        "Inzerát by snesl jednu větu služby nad popis bytu. Bez ní karusel prodává nemovitost, ne způsob prodeje. U správy pronájmu by se dalo nahradit skončené vánoční karty nesezónní verzí stejné nabídky, protože teď pro pronajímatele zbyla jen jedna karta."
+      ],
+      "citations": [
+        {
+          "library_id": "1876164360363416",
+          "quote": "Nejhezčí světlo o Vánocích je to, které svítí doma.",
+          "meta": "7 dní od 24. 12. · nové video · stejný úvod mají všechna čtyři další nová videa"
+        },
+        {
+          "library_id": "4562023080741794",
+          "quote": "Ušetřete statisíce na Bezrealitky.cz",
+          "meta": "Popis odkazu u karty, která má 155 dní a prázdný primární text"
+        },
+        {
+          "library_id": "1063221776680768",
+          "quote": "Neprodávejte pod cenou. Díky našim datům nastavíme strategii tak, abyste získali maximum.",
+          "meta": "149 dní od 4. 8. · obrázek · stejný text má šest karet Komfortu"
+        },
+        {
+          "library_id": "4704478389829778",
+          "quote": "Nájemníky, opravy i vyúčtování řešíme my. Kalkulace nezávazně.",
+          "meta": "99 dní od 23. 9. · obrázek · jediná karta, která zmiňuje kalkulaci"
+        }
+      ]
+    },
+    {
+      "id": "lessons",
+      "title": "Poučení pro Vlastníky",
+      "summary": "Konkurenční nabídka pro majitele se přes svátky nezměnila. Do nového roku zůstává jasný rozdíl: inzerce zdarma, bez provize a napřímo.",
+      "paragraphs": [
+        "Co Bezrealitky nechává zapnuté, je strach z provize realitce a nabídka, že „profíci“ stojí 1,5 % + DPH místo 5 %, a že se platí až po prodeji. Za týden od minulého snímku se na tom nic nezměnilo, Komfort má pořád 24 ze 43 karet. Vlastníci.cz jsou portál, kde majitel inzeruje sám, zdarma a bez provize, a prodej nebo pronájem domlouvá napřímo. Z těchto reklam nejde vyčíst, že by Vlastníci dělali smlouvy, úschovu nebo správu pronájmu, a tenhle text to netvrdí.",
+        "Proti Komfortu tedy nestojí „taky servis, jen levnější“. Vedle něj stojí věta, kterou jejich nejstarší karty už říkají: obchod napřímo a bez provize. U nich je ta věta dveřmi do placené služby. U Vlastníků je ta věta celý produkt. 1,5 % je pořád odměna z ceny. Kdo prodá nebo pronajme sám, neplatí ani 5 %, ani 1,5 %.",
+        "Sezónní texty Bezrealitky vydržely krátce. Minulý týden zmizela vánoční videa Premium profilu, teď vánoční karty Správce, které k 24. 12. běžely 4 dny. Stálé karty Komfortu mezitím běžely dál. Pro Vlastníky z toho plyne držet stálé reklamy s jasnou nabídkou i přes svátky a sezónní přání nebo nabídku dopředu opatřit koncovým datem.",
+        "Na začátku roku 2027 se dá využít stejný motiv, jaký mají nová videa: nový rok a domov. Vlastníci ho ale mohou rovnou spojit s konkrétním krokem pro majitele, který chce prodat nebo pronajmout sám. Krátký nadpis s jedním faktem stačí, jak ukazuje 155 dní stará karta bez primárního textu.",
+        "Pronajímatele teď Bezrealitky v zachycených kartách oslovují jen jednou reklamou a pro nájemníky už tu není žádná reklama na Premium profil. Bazoš nemá žádnou aktivní reklamu. Vlastníci mohou v lednu otestovat samostatnou reklamu pro pronajímatele: inzerát zdarma, bez provize a zájemci se ozvou napřímo. Vedle ní je vhodné ponechat stálé sdělení pro prodejce, protože právě na prodávající míří většina dlouho běžících karet konkurence."
+      ],
+      "citations": [
+        {
+          "library_id": "1031610653058162",
+          "quote": "Provize realitce ukrojí z prodeje statisíce.",
+          "meta": "155 dní · nejstarší bezprovizní věta, kterou má smysl postavit proti odměně 1,5 %"
+        },
+        {
+          "library_id": "1408231274494230",
+          "quote": "Odměna jen 1,5 % + DPH. Neplaťte 5 % jinde.",
+          "meta": "Nadpis, který běží 149 dní. Vlastníci k tomu mohou dodat, že neúčtují ani těch 1,5 %."
+        },
+        {
+          "library_id": "1805141617263328",
+          "quote": "v roce 2027 bydlení, které se stane vaším domovem.",
+          "meta": "7 dní · nové video · novoroční motiv bez nabídky"
+        }
+      ]
+    }
+  ],
+  "ideas": [
+    "Prodejte v roce 2027 napřímo. Inzerát na Vlastníci.cz je zdarma.",
+    "Bez provize. A bez odměny 1,5 %.",
+    "Nový rok, nový nájemník. Pronajměte sami a bez provize.",
+    "Pronájem bez realitky a bez procent z nájmu.",
+    "Neplaťte odměnu za to, že se domluvíte sami."
+  ],
+  "changes": {
+    "summary": "Od 24. 12. se dlouho běžící texty Komfortu a nabídky bez provize nezměnily. Skončilo pět karet: tři vánoční karty služby Bezrealitky Správce, poslední video Premium profilu a jeden konkrétní inzerát. Přibylo pět videí z 24. 12. s přáním k Vánocům a do roku 2027. Karty z 24. 12., které běží dál, mají teď o 7 dní víc.",
+    "points": [
+      "Nové karty 1887637399025483, 1735237084913527, 1876164360363416, 1805141617263328 a 1813609750119080: pět videí od 24. 12. 2026, celkem 8 variant, se stejným přáním „Nejhezčí světlo o Vánocích je to, které svítí doma.“ Tři z nich přidávají hashtagy, dvě ne. Nemají ve snímku nadpis ani popis, výzvu See Details má jen 1887637399025483. Mají 7 dní.",
+      "Ukončené 1880161669683580, 1425550846317876 a 1492405849525757: všechny tři karty Správce od 20. 12. („Milý Ježíšku, letos si nepřeju nic velkého.“), každá s 1 variantou. K 24. 12. měly 4 dny.",
+      "Ukončená 2161481921111808: poslední video Premium profilu od 23. 9. („Hledání pronájmu nemusí být výslech.“), 1 varianta, k 24. 12. mělo 92 dní. Ukončená 1463238491898643: karusel od 25. 11. na prodej rodinného domu a rekreačního objektu v Tuchořicích za 9 850 000 Kč, k 24. 12. měl 29 dní.",
+      "Bezrealitky: Ad Library v ČR uvádí 57 aktivních reklam (bylo 56, ▲ 1,8 %), ve všech zemích 92 (bylo 90, ▲ 2,2 %), zachycených karet je 43 (stejně jako minule), variant včetně verzí 75 (bylo 72, ▲ 4,2 %). Odlišných kreativ je 28 (bylo 29, ▼ 3,4 %).",
+      "Témata podle pravidel dashboardu: Komfort 24 karet (beze změny), Bez provize 2 (beze změny), Konkrétní inzeráty 10 (bylo 11, ▼ 9,1 %), Premium profil 0 (byla 1, ▼ 100 %), Správa a garance nájmu 1 (beze změny), Ostatní 6 (byly 4, ▲ 50,0 %). Do Ostatních dashboard řadí tři skončené karty Správce i pět nových přání. Podle obsahu tak karet pro pronajímatele ubylo ze 4 na 1.",
+      "Medián délky běhu stoupl ze 123 na 130 dní, průměr z 95,7 na 99,7 dne. Přes 90 dní běží 26 karet (bylo 27), protože skončilo zářijové video Premium profilu. Nejdelší běh mají tři karty od 29. 7.: 1031610653058162, 4562023080741794 a 27842894508655544, teď 155 dní (bylo 148).",
+      "Změny u pokračujících karet: karusely 2074105133266161 (Olomouc) a 2581907869293489 (Ústí nad Labem) mají 9 karet místo 10. U videa 1047308054702527 chybí na konci nadpisu „Platíte až po úspěšném prodeji“ tečka. Jinak se texty pokračujících karet nezměnily.",
+      "Formáty: obrázky 19 (bylo 22, ▼ 13,6 %), videa 14 (bylo 10, ▲ 40,0 %), karusely 10 (bylo 11, ▼ 9,1 %). Téma Komfort zůstalo na 24 kartách, medián 149 dní (bylo 142). Žádná karta Komfortu neskončila.",
+      "Bazoš: 0 aktivních reklam, beze změny. Hledání „bazos.cz“ má 22 výsledků (bylo 15, ▲ 46,7 %)."
+    ]
+  }
+}
